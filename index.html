@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b141b">
+  <meta name="theme-color" content="#101019">
   <meta name="description" content="Projetos de análise, engenharia de dados e Power BI de Alison Rodrigues Maia.">
   <title>Alison Rodrigues Maia · Portfólio de Dados</title>
   <link rel="icon" href="data:,">
@@ -16,9 +16,10 @@
     <div class="wrap top-inner">
       <a class="brand" href="index.html" aria-label="Alison Maia, início"><span class="monogram" aria-hidden="true">AM</span><span>Alison Maia<span class="brand-dot">.</span></span></a>
       <nav aria-label="Navegação principal">
-        <a href="#projetos">Projetos</a>
-        <a href="#laboratorio">Laboratório</a>
         <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#laboratorio">Lab de dados</a>
+        <a href="#projetos">Projetos</a>
       </nav>
       <a class="top-github" href="https://github.com/Alison-DS">GitHub</a>
     </div>
@@ -29,7 +30,7 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <p class="eyebrow"><span aria-hidden="true"></span> Alison Rodrigues Maia</p>
-          <h1 id="titulo-principal">Dados que ajudam <em>a decidir.</em></h1>
+          <h1 id="titulo-principal">Dos dados brutos <em>às decisões.</em></h1>
           <p class="hero-summary">Estudo Ciência de Dados na FIAP e desenvolvo projetos com Python, SQL e Power BI. Da coleta ao painel, gosto de descobrir o que os dados mostram e onde a análise exige cuidado.</p>
           <div class="actions">
             <a class="button primary" href="#projetos">Explorar projetos</a>
@@ -40,40 +41,48 @@
           <div class="portrait">
             <img src="perfil.png" alt="Retrato de Alison Rodrigues Maia" width="1086" height="1225" fetchpriority="high">
           </div>
-          <figcaption><span class="portrait-rule" aria-hidden="true"></span> Ciência de Dados <span>FIAP</span></figcaption>
+          <figcaption>
+            <div class="portrait-note note-data"><strong>Engenharia de dados</strong><span>Python e SQL</span></div>
+            <div class="portrait-note note-bi"><strong>Business Intelligence</strong><span>Power BI</span></div>
+          </figcaption>
         </figure>
-      </div>
-      <div class="wrap toolstrip" aria-label="Ferramentas usadas nos projetos">
-        <span>Python</span><span>SQL</span><span>PostgreSQL</span><span>Power BI</span><span>Excel</span>
       </div>
     </section>
 
-    <section class="wrap section" id="projetos" aria-labelledby="titulo-projetos">
-      <div class="section-head">
-        <div>
-          <h2 id="titulo-projetos">Projetos em dados<span class="brand-dot">.</span></h2>
-          <p>Conheça a pergunta, o método e os resultados de cada estudo.</p>
-        </div>
-        <div class="filter" role="group" aria-label="Filtrar projetos">
-          <button type="button" aria-pressed="true" data-filter="todos">Todos</button>
-          <button type="button" aria-pressed="false" data-filter="bi">Power BI</button>
-          <button type="button" aria-pressed="false" data-filter="etl">ETL</button>
-          <button type="button" aria-pressed="false" data-filter="modelagem">Modelagem</button>
+    <section class="wrap section about" id="sobre" aria-labelledby="titulo-sobre">
+      <div>
+        <h2 id="titulo-sobre">Um pouco <em>sobre mim.</em></h2>
+        <p>Sou Alison Rodrigues Maia, estudante de Ciência de Dados na FIAP. Gosto de seguir o dado desde a origem, entender onde ele pode falhar e construir análises que outras pessoas consigam reproduzir.</p>
+        <p>Meus projetos incluem pipelines com dados públicos, relatórios comerciais no Power BI e um modelo para priorizar contatos de retenção.</p>
+        <div class="actions"><a class="button secondary" href="https://github.com/Alison-DS">Conhecer meu GitHub</a></div>
+      </div>
+      <dl class="skills">
+        <div><dt>Engenharia de dados</dt><dd>Coleta, ETL, SQL e PostgreSQL</dd></div>
+        <div><dt>Análise</dt><dd>Python, qualidade de dados e modelagem</dd></div>
+        <div><dt>Visualização</dt><dd>Power BI, Excel e painéis web</dd></div>
+      </dl>
+    </section>
+
+    <section class="education-section" id="formacao" aria-labelledby="titulo-formacao">
+      <div class="wrap section education">
+        <h2 id="titulo-formacao">Formação.</h2>
+        <div class="education-card">
+          <p class="eyebrow">FIAP</p>
+          <h3>Ciência de Dados</h3>
+          <p>Formação em andamento com projetos de engenharia de dados, análise exploratória, modelagem e visualização.</p>
         </div>
       </div>
-      <p id="filtro-resultado" class="sr-only" aria-live="polite"></p>
-      <div id="projetos-lista" class="projects-grid"></div>
-      <noscript><p><a href="https://sites.google.com/view/portfolio-alison/">Ver os seis projetos no portfólio original</a></p></noscript>
     </section>
 
     <section class="lab-section" id="laboratorio" aria-labelledby="titulo-lab">
       <div class="wrap section lab-grid">
         <div class="lab-copy">
-          <h2 id="titulo-lab">Laboratório de preços<span class="brand-dot">.</span></h2>
+          <h2 id="titulo-lab">Laboratório <em>de dados.</em></h2>
           <p>O preço do etanol mudou na mesma proporção para todos os postos? Compare a mediana da cidade com a variação mediana dos postos pesquisados nas duas semanas.</p>
           <a class="button secondary" href="laboratorio.html">Abrir painel completo</a>
         </div>
         <div class="lab-surface">
+          <div class="lab-window"><span aria-hidden="true"></span> Observatório de Preços · análise semanal</div>
           <div class="lab-heading">
             <div><h3>Variação semanal do etanol</h3><p id="lab-periodo"></p></div>
             <label for="lab-cidade">Município
@@ -85,23 +94,29 @@
       </div>
     </section>
 
-    <section class="wrap section about" id="sobre" aria-labelledby="titulo-sobre">
-      <div>
-        <h2 id="titulo-sobre">Sobre mim<span class="brand-dot">.</span></h2>
-        <p>Sou Alison Rodrigues Maia, estudante de Ciência de Dados na FIAP. Trabalho em projetos de portfólio que passam por extração, validação, análise e visualização. Gosto de documentar as escolhas para que outras pessoas consigam conferir os resultados.</p>
+    <section class="wrap section" id="projetos" aria-labelledby="titulo-projetos">
+      <div class="section-head">
+        <div>
+          <h2 id="titulo-projetos">Projetos <em>em dados.</em></h2>
+          <p>Estudos de caso com análise, painel e arquivos para baixar no GitHub.</p>
+        </div>
+        <div class="filter" role="group" aria-label="Filtrar projetos">
+          <button type="button" aria-pressed="true" data-filter="todos">Todos</button>
+          <button type="button" aria-pressed="false" data-filter="bi">Power BI</button>
+          <button type="button" aria-pressed="false" data-filter="etl">ETL</button>
+          <button type="button" aria-pressed="false" data-filter="modelagem">Modelagem</button>
+        </div>
       </div>
-      <dl class="skills">
-        <div><dt>Engenharia de dados</dt><dd>Coleta, ETL, SQL e PostgreSQL</dd></div>
-        <div><dt>Análise</dt><dd>Python, qualidade de dados e modelagem</dd></div>
-        <div><dt>Visualização</dt><dd>Power BI, Excel e painéis web</dd></div>
-      </dl>
+      <p id="filtro-resultado" class="sr-only" aria-live="polite"></p>
+      <div id="projetos-lista" class="projects-grid"></div>
+      <noscript><p><a href="https://github.com/Alison-DS/portfolio-dados/releases/tag/projetos-v1">Baixar os seis projetos no GitHub</a></p></noscript>
     </section>
   </main>
 
   <footer>
     <div class="wrap footer-inner">
       <span>Alison Rodrigues Maia <span class="brand-dot">·</span> Portfólio de Dados</span>
-      <nav aria-label="Links do rodapé"><a href="https://github.com/Alison-DS">Perfil no GitHub</a><a href="https://sites.google.com/view/portfolio-alison/">Portfólio original</a></nav>
+      <nav aria-label="Links do rodapé"><a href="https://github.com/Alison-DS">Perfil no GitHub</a><a href="https://github.com/Alison-DS/portfolio-dados/releases/tag/projetos-v1">Arquivos dos projetos</a></nav>
     </div>
   </footer>
 </body>

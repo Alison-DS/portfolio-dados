@@ -1,5 +1,5 @@
-const site = 'https://sites.google.com/view/portfolio-alison/';
-const drive = 'https://drive.google.com/file/d/';
+const downloads = 'https://github.com/Alison-DS/portfolio-dados/releases/download/projetos-v1/';
+const powerBi = 'https://app.powerbi.com/view?r=';
 
 const projects = [
   {
@@ -8,7 +8,7 @@ const projects = [
     category: 'Engenharia de dados',
     filters: ['etl'],
     tags: ['Python', 'PostgreSQL', 'ETL'],
-    accent: '#a9e2cb', wash: '#25493e',
+    accent: '#cbb3ff', wash: '#3c2862',
     metric: '534.717', metricLabel: 'preços válidos em 2025',
     short: 'Um pipeline de dados públicos para acompanhar a variação semanal nos postos pesquisados pela ANP.',
     intro: 'Comparei a evolução dos preços de gasolina comum, etanol e diesel S10 em 419 municípios brasileiros. O projeto acompanha tanto a mediana municipal quanto a variação nos mesmos postos em semanas consecutivas.',
@@ -21,8 +21,8 @@ const projects = [
       'Goiânia, 18 de agosto. A mediana geral do etanol caiu 14,01%. A mediana das variações nos 24 postos comparáveis foi 0,00%.',
       'Belo Horizonte, 24 de novembro. Para o etanol, a alta foi de 9,78% na mediana geral e de 2,28% entre os 38 postos pareados.'
     ],
-    zip: '16AXIVU_pmu7tNvBEdNU1_4dP9IRoJn15',
-    local: true
+    zip: 'ObservatorioCombustiveis-ETL.zip',
+    panel: 'laboratorio.html'
   },
   {
     slug: 'churn-retencao',
@@ -43,7 +43,8 @@ const projects = [
       'Com capacidade para contatar 20% da base, a fila do modelo incluiu 9.042 casos de churn observados. A referência aleatória esperada era de 6.099.',
       'O resultado ajuda a dimensionar um piloto com grupo de controle para medir a retenção incremental.'
     ],
-    zip: '1ZHy4mA9urnKzs_pFOcOjca2QzaxV1_eQ'
+    zip: 'ChurnRetencao-Projeto-Revisado.zip',
+    panel: powerBi + 'eyJrIjoiNjNhZGFlZDItMWU4NC00NjQ3LWE5ZDItMjY2NDU4ZjdmOGEwIiwidCI6ImYwOGYyYTNjLWU1MjctNGM4Yi05OThjLTZlNDE3MzY3MWQ3NiJ9&pageName=9a76a297a3754ebfa2f1'
   },
   {
     slug: 'olist-marketplace',
@@ -63,7 +64,13 @@ const projects = [
       'São Paulo e Rio de Janeiro responderam juntos por 50,7% dos atrasos no recorte analisado.',
       'O cruzamento de notas e prazos permite identificar onde a experiência do cliente merece investigação.'
     ],
-    zip: '1u7wx9h7WoOKX5iWg3Rx6juKbF1qTU74v'
+    gallery: [
+      ['olist-resumo.png', 'Resumo executivo do Power BI'],
+      ['olist-logistica.png', 'Análise de logística e entregas'],
+      ['olist-experiencia.png', 'Avaliações e experiência do cliente']
+    ],
+    zip: 'OlistMarketplace-Projeto.zip',
+    panel: powerBi + 'eyJrIjoiYmVlMWFhNWUtNmM5NS00YWFhLThhMDQtZGIwNjA4ZjUyOTkxIiwidCI6ImYwOGYyYTNjLWU1MjctNGM4Yi05OThjLTZlNDE3MzY3MWQ3NiJ9&pageName=f2453320e2374149af3f'
   },
   {
     slug: 'service-desk-analytics',
@@ -83,7 +90,8 @@ const projects = [
       'A série temporal dá contexto aos volumes de abertura e ao tempo de resolução.',
       'O cruzamento por prioridade e grupo final permite localizar chamados que merecem revisão e conferir seus registros anonimizados.'
     ],
-    zip: '17qdErf5vjiFynUqa-wDMeS422TAXHtqp'
+    zip: 'ServiceDeskAnalytics-Projeto.zip',
+    panel: powerBi + 'eyJrIjoiMGMwZTU4MzEtZDJjZS00ZTNiLTkzZmUtZGE2YjhhYzAzZjc3IiwidCI6ImYwOGYyYTNjLWU1MjctNGM4Yi05OThjLTZlNDE3MzY3MWQ3NiJ9&pageName=5c11e959ddc446978c62'
   },
   {
     slug: 'fechamento-comercial',
@@ -103,7 +111,8 @@ const projects = [
       'Novembro de 2013 teve receita de cerca de US$ 3,42 milhões e margem bruta de −0,4%.',
       'A análise indicou investigar custos e descontos em bicicletas, além dos territórios que pressionaram a receita.'
     ],
-    zip: '1IDqJPR5x7_xSHkHcDgA6uBfYyNtBb9GH'
+    zip: 'FechamentoComercial-Projeto.zip',
+    panel: powerBi + 'eyJrIjoiNTNhNDM1YTctYjZmMC00MjljLWJhMTYtOGYxMTZkYjcwYmE4IiwidCI6ImYwOGYyYTNjLWU1MjctNGM4Yi05OThjLTZlNDE3MzY3MWQ3NiJ9&pageName=e4194c4e7fe248cdb56b'
   },
   {
     slug: 'opuline',
@@ -123,7 +132,8 @@ const projects = [
       'O estudo reuniu quatro padrões de desempenho comercial apresentados nas páginas do painel.',
       'O detalhamento por região e categoria ajuda a contextualizar o faturamento geral e examinar o desempenho frente às metas.'
     ],
-    zip: '1MC10F9dyf45_WgRn-UTyuwcD7a9j5brY'
+    zip: 'OpulineCosmeticos-Projeto.zip',
+    panel: powerBi + 'eyJrIjoiYTA2MTQwMDUtMjljOS00ODJiLThhMmItZjhkYTE2YzQxOGY1IiwidCI6IjExZGJiZmUyLTg5YjgtNDU0OS1iZTEwLWNlYzM2NGU1OTU1MSIsImMiOjR9'
   }
 ];
 
@@ -151,20 +161,52 @@ function chips(tags) {
   return list;
 }
 
-function card(project) {
-  const article = element('article', 'project');
-  article.dataset.filters = project.filters.join(' ');
+function metricCover(project) {
   const accentPanel = element('div', 'project-metric');
   const metric = element('div');
+  metric.append(element('span', 'metric-category', project.category));
   metric.append(element('strong', 'metric-value', project.metric), element('span', 'metric-label', project.metricLabel));
   const motif = element('div', 'chart-motif');
   motif.setAttribute('aria-hidden', 'true');
   accentPanel.append(metric, motif);
+  return accentPanel;
+}
+
+function panelGallery(project) {
+  const gallery = element('figure', 'panel-gallery');
+  const image = element('img');
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  const controls = element('div', 'gallery-controls');
+  controls.setAttribute('role', 'group');
+  controls.setAttribute('aria-label', 'Prévia do painel ' + project.title);
+  const dots = project.gallery.map(([, title]) => {
+    const dot = element('button', 'gallery-dot');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', title);
+    return dot;
+  });
+  function choose(index) {
+    const [file, description] = project.gallery[index];
+    image.src = file;
+    image.alt = description;
+    dots.forEach((dot, choice) => dot.setAttribute('aria-pressed', String(choice === index)));
+  }
+  dots.forEach((dot, index) => dot.addEventListener('click', () => choose(index)));
+  choose(0);
+  controls.append(...dots);
+  gallery.append(image, controls);
+  return gallery;
+}
+
+function card(project) {
+  const article = element('article', 'project');
+  article.dataset.filters = project.filters.join(' ');
   const body = element('div', 'project-body');
   const details = link('Ver estudo de caso', 'projeto.html?projeto=' + project.slug, 'card-link');
   details.setAttribute('aria-label', 'Ver estudo de caso de ' + project.title);
   body.append(element('h3', '', project.title), element('p', '', project.short), chips(project.tags), details);
-  article.append(accentPanel, body);
+  article.append(project.gallery ? panelGallery(project) : metricCover(project), body);
   projectColors(article, project);
   return article;
 }
@@ -216,8 +258,8 @@ function startLab(select) {
     period.textContent = data.period;
     const coverage = data.stations + ' postos pesquisados · ' + data.pairs + ' presentes nas duas semanas';
     chart.replaceChildren(
-      comparisonBar('Mediana da cidade', data.city, '#ffc18f'),
-      comparisonBar('Variação nos mesmos postos', data.matched, '#a1dbc9'),
+      comparisonBar('Mediana da cidade', data.city, '#bd9eff'),
+      comparisonBar('Variação nos mesmos postos', data.matched, '#a4ded6'),
       element('p', 'lab-note', coverage)
     );
   }
@@ -241,23 +283,23 @@ function startCase(article) {
   const header = element('header', 'case-hero');
   projectColors(header, project);
   const actions = element('div', 'actions');
-  actions.append(link('Abrir painel interativo', project.local ? '#painel' : site + project.slug, 'button primary'));
-  actions.append(link('Baixar ZIP do projeto', drive + project.zip + '/view', 'button secondary'));
+  actions.append(link('Abrir painel interativo', '#painel', 'button primary'));
+  actions.append(link('Baixar ZIP no GitHub', downloads + project.zip, 'button secondary'));
   header.append(element('p', 'eyebrow', project.category), element('h1', '', project.title), element('p', 'case-intro', project.intro), actions);
   const content = element('div', 'case-grid');
   content.append(caseList('Como foi feito', project.method), caseList('O que a análise mostrou', project.findings));
-  article.replaceChildren(header, content);
-
-  if (project.local) {
-    const panel = element('section', 'case-block case-panel');
-    panel.id = 'painel';
-    const frame = element('iframe');
-    frame.src = 'laboratorio.html';
-    frame.title = 'Painel interativo do Observatório de Preços de Combustíveis';
-    frame.loading = 'lazy';
-    panel.append(element('h2', '', 'Painel interativo'), link('Abrir painel em uma página própria', 'laboratorio.html', 'back'), frame);
-    article.append(panel);
-  }
+  const panel = element('section', 'case-block case-panel');
+  panel.id = 'painel';
+  const frame = element('iframe');
+  frame.src = project.panel;
+  frame.title = 'Painel interativo de ' + project.title;
+  frame.loading = 'lazy';
+  frame.allowFullscreen = true;
+  const externalPanel = link('Abrir painel em uma página própria', project.panel, 'back');
+  externalPanel.target = '_blank';
+  externalPanel.rel = 'noopener';
+  panel.append(element('h2', '', 'Painel interativo'), externalPanel, frame);
+  article.replaceChildren(header, content, panel);
 }
 
 const grid = document.querySelector('#projetos-lista');
